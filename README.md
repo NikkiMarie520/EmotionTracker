@@ -1,53 +1,54 @@
 # 🧠 Emotion Tracker
 
-A simple Python-based tool that allows users to check in with their emotions and receive guided responses.
+A Python tool for emotional check-ins and guided reflection.
 
 ---
 
 ## ✨ Purpose
 
-This project was created by combining my background in psychology with my growing interest in software engineering.
+This project combines my background in psychology with my growing interest in software engineering.
 
-I wanted to build something simple but meaningful — a tool that encourages users to pause, reflect, and better understand what they’re feeling.
+I created it as a simple way for users to pause, identify what they are feeling, and receive a reflective response. The goal is to show how even basic code can support meaningful user experiences.
 
 ---
 
-## ⚙️ How It Works
+## ⚙️ Features
 
-The program asks the user how they are feeling and provides a response based on their input.
-
-Example:
-- Input: "anxious"
-- Output: A calming prompt to help regulate emotions
+- Accepts user mood input
+- Provides guided responses based on emotion
+- Uses a loop to allow multiple check-ins
+- Includes validation for unrecognized inputs
 
 ---
 
 ## 🛠️ Tech Used
 
 - Python
-- Basic conditional logic (if/else)
+- Conditional logic
+- While loops
 - User input/output
 
 ---
 
 ## 🌱 What I Learned
 
-- How to structure a simple Python program  
-- How to use conditional statements to guide user interaction  
-- How to connect real-world concepts (emotions) with code  
+- How to build a more interactive command-line program
+- How to improve user experience with clearer responses
+- How to use loops and conditions together in Python
 
 ---
 
 ## 🚀 Future Improvements
 
-- Add more emotional responses  
-- Create a loop for continuous tracking  
-- Store user inputs for pattern recognition over time  
+- Save mood history over time
+- Add more emotional states
+- Track patterns and trends
+- Turn this into a small app with a visual interface
 
 ---
 
 ## 💡 Why This Matters
 
-As someone with a background in psychology, I’m interested in building tools that help people better understand themselves.
+As someone with a background in psychology, I’m interested in building technology that feels thoughtful and human-centered.
 
-This project is a small step toward combining behavioral insight with technology to create meaningful user experiences.
+This project reflects my interest in combining behavioral insight with simple, practical tools.
